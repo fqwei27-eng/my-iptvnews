@@ -1,0 +1,37 @@
+#EXTM3U
+
+# Phoenix 中文（来源：iptv-org streams/cn.m3u）
+#EXTINF:-1 tvg-id="PhoenixChinese.cn@CN" group-title="News",凤凰中文 (Phoenix Chinese) - iptv-org
+http://223.110.245.139/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8
+
+# Phoenix 资讯（备用，来源：best-fan）
+#EXTINF:-1 tvg-id="PhoenixInfo.hk@HK" group-title="News",凤凰资讯 (Phoenix Info) - best-fan
+http://zmgd.zyrnet.com:8888/hls/109/index.m3u8
+
+# CNN International (示例来自 iptv-org 的 Pluto 镜像)
+#EXTINF:-1 tvg-id="CNNInternational" group-title="News",CNN International - iptv-org (pluto/jmp2 mirror)
+https://jmp2.uk/plu-66c45afaa72e7b0008a2b153.m3u8
+
+# CNN Headlines (备用)
+#EXTINF:-1 tvg-id="CNNHeadlines" group-title="News",CNN Headlines - iptv-org (pluto)
+https://jmp2.uk/plu-5421f71da6af422839419cb3.m3u8
+
+# BBC News (示例公开 CDN 链接，来自 iptv-org categories/news)
+#EXTINF:-1 tvg-id="BBCNews.uk" group-title="News",BBC News HD - iptv-org
+http://1111296894.rsc.cdn77.org/LS-ATL-54548-6/index.m3u8
+
+# FOX News (示例，来自 iptv-org streams/us.m3u)
+#EXTINF:-1 tvg-id="FoxNews.us" group-title="News",FOX News Channel - iptv-org
+http://41.205.77.102/FOX-NEWS/index.m3u8
+
+# FOX News (备用高清)
+#EXTINF:-1 tvg-id="FoxNewsHD" group-title="News",FOX News HD - iptv-org
+http://167.250.126.140:7777/FOXNEWS-HD/index.m3u8
+
+# ZDF (Germany - public broadcaster, from iptv-org streams/de.m3u)
+#EXTINF:-1 tvg-id="ZDF.de" group-title="News",ZDF HD - iptv-org
+https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8
+
+# ARD (example: ARD-alpha / BR feed; public broadcaster - iptv-org)
+#EXTINF:-1 tvg-id="ARD.de" group-title="News",ARD (BR/alpha feed) - iptv-org
+https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
